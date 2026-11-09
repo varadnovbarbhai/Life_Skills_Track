@@ -1,9 +1,4 @@
-------------------------------------------------------Listening and Active Comunication-------------------------------------------------------------------------------------
-Q1. What are the steps/strategies for active listening? (Minimum 6 points)
-
-    Listen carefully – Pay close attention to what the speaker is saying and try to understand the message clearly.
-    Stay focused – Avoid letting your own thoughts or other distractions take your attention away from the speaker.
-------------------------------------------------------Listening and Active Comunication-------------------------------------------------------------------------------------
+------------------------------------------------------Listening and Active Communication ----------------------------------------------------------------------
 
 ## Q1. What are the steps/strategies for active listening? (Minimum 6 points)
 
